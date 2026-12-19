@@ -19,6 +19,7 @@ def build(tag=None):
     if tag is not None and tag != 'v' + version:
         raise ValueError('Release tag must match xtlaw/extension.json')
     files = {'extension.json': manifest, 'LICENSE': (ROOT / 'LICENSE').read_bytes()}
+    files['icon.svg'] = (ROOT / 'xtlaw/icon.svg').read_bytes()
     for resource in RESOURCES:
         files[f'{NAME}/{resource}'] = (ROOT / resource).read_bytes()
     if not files[f'{NAME}/SKILL.md'].startswith(f'---\nname: {NAME}\n'.encode()):
