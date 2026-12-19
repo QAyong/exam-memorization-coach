@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "format": "compiled",
+  "id": "p9958d195ed0a41ec833f673046b59271.exam-memorization-coach",
+  "name": "法学生考试记忆助手",
+  "description": "把教材、笔记和错题整理成记忆讲义或 Anki 卡片，支持法考、法硕、国考和省考备考。",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "engines": { "lexora": ">=0.7.2 <1.0.0" },
+  "categories": ["法律", "学习"],
+  "tags": ["技能", "法考", "法硕", "公务员考试", "Anki"],
+  "permissions": {},
+  "contributes": {
+    "skills": [{
+      "id": "p9958d195ed0a41ec833f673046b59271.exam-memorization-coach.coach",
+      "path": "exam-memorization-coach/SKILL.md"
+    }]
+  }
+}

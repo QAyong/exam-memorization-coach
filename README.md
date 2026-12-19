@@ -23,6 +23,12 @@ git clone https://github.com/QAyong/exam-memorization-coach.git
 
 讲义可以直接由模型生成。运行配套脚本需要 Python 3.9 或更高版本。导出 APKG 还需要 `genanki`，可用下文的 `uv` 命令临时加载。
 
+### XTLaw 安装和发布
+
+XTLaw 0.7.2 至 1.0.0 之前的版本可从 [Releases](https://github.com/QAyong/exam-memorization-coach/releases) 下载 `.lexora-extension` 安装。市场收录后也可搜索“法学生考试记忆助手”。如果已通过 GitHub 导入同一个技能，建议只启用一份。
+
+维护者在仓库根目录运行 `python3 xtlaw/build.py` 即可离线打包到 `dist/`，无需安装 Anki 或 Python 第三方库。新增技能资源时同步更新 `xtlaw/build.py` 的 `RESOURCES`。发布时更新 `xtlaw/extension.json` 的版本，保留插件和技能 ID，提交后推送对应的 `vX.Y.Z` 标签。GitHub Actions 校验版本并创建带安装包的 Release。市场仓库独立检查新版本，审核合并后才会向市场用户提供更新。
+
 ## 试试看
 
 附上学习材料后，可以直接说：
