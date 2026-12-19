@@ -1,0 +1,14 @@
+study/
+notes/
+cards/
+index.json
+cards.json
+*.apkg
+*.colpkg
+*.anki2*
+*.tsv
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
